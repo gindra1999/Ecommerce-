@@ -1,0 +1,125 @@
+###
+POST http://localhost:3000/api/register
+Content-Type: application/json
+
+{
+  "name": "Indrasena",
+  "email": "inNrL@example.com",
+  "gender": "male",
+  "phone": "9876555867",
+  "password": "securePassword"
+}
+
+
+
+###
+POST http://localhost:3000/api/login
+Content-Type: application/json
+
+{
+  "email": "inNrL@example.com",
+  "password": "securePassword"
+}
+
+
+###
+POST http://localhost:3000/admin/login
+Content-Type: application/json
+
+{
+  "email": "admin@gmail.com", 
+  "password": "indra9493"
+}
+
+
+###
+GET http://localhost:3000/admin/users
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjE2NTYzNTMsImV4cCI6MTc2MTY1OTk1M30.PTCV7fSB6mrCeZXzVtPimpYZ8hRMdgXwhmMC2vKBMHo
+
+###
+GET http://localhost:3000/admin/users/6898c955ea9172c825e83b9e
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTc1MTM2MDEsImV4cCI6MTc1NzUxNzIwMX0.Wz4hwI-40ulOxH-87xPrtRxMFwuYkOYTCn2evy0gZoA
+
+
+
+
+###
+GET http://localhost:3000/admin/orders
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTc1MTM2MDEsImV4cCI6MTc1NzUxNzIwMX0.Wz4hwI-40ulOxH-87xPrtRxMFwuYkOYTCn2evy0gZoA
+
+
+###
+###
+PUT  http://localhost:3000/admin/users/6898c955ea9172c825e83b9e
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTc1MTM2MDEsImV4cCI6MTc1NzUxNzIwMX0.Wz4hwI-40ulOxH-87xPrtRxMFwuYkOYTCn2evy0gZoA
+
+{
+  "name": "IndraSen",
+  "email": "in@gmail.com"
+}
+
+
+###
+DELETE http://localhost:3000/admin/users/6898c955ea9172c825e83b9e
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTc1MTM2MDEsImV4cCI6MTc1NzUxNzIwMX0.Wz4hwI-40ulOxH-87xPrtRxMFwuYkOYTCn2evy0gZoA
+
+
+###
+GET  http://localhost:3000/admin/users/search/In
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTc1MTM2MDEsImV4cCI6MTc1NzUxNzIwMX0.Wz4hwI-40ulOxH-87xPrtRxMFwuYkOYTCn2evy0gZoA
+
+
+
+
+
+###
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+  "name": "Indra",
+  "email": "indra@example.com",
+  "phone": "9876543210",
+  "password": "strongPassword"
+}
+
+
+
+
+
+
+
+###
+GET http://localhost:3000/admin/protected
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjE2NTg2NTYsImV4cCI6MTc2MTY2MjI1Nn0.vpiXojTealUj-nZXvMFgWCTKm3Xp_2MS2MOy7tIU1gI
+
+
+###
+GET http://localhost:3000/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OTg1MWMyZjc2MmY3OTcxMjJmNTgzYiIsImlhdCI6MTc1NDg1MDI2MiwiZXhwIjoxNzU0ODUzODYyfQ.alYBJdJIdxxBXvEWIx8GUbCyWbE6OBM3TXJlyI9Cpjk
+
+
+
+###
+GET http://localhost:3000/admin/orders/689f2a1f28517ba49e724a3c
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTc1MTM2MDEsImV4cCI6MTc1NzUxNzIwMX0.Wz4hwI-40ulOxH-87xPrtRxMFwuYkOYTCn2evy0gZoA
+
+
+
+###
+PUT http://localhost:3000/admin/orders/689f2a1f28517ba49e724a3c
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTc1MTM2MDEsImV4cCI6MTc1NzUxNzIwMX0.Wz4hwI-40ulOxH-87xPrtRxMFwuYkOYTCn2evy0gZoA
+
+{
+  "status": "Shipped" 
+}
